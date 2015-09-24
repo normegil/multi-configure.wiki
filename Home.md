@@ -1,4 +1,4 @@
-# Multi-Configure wiki
+# Multi-configure wiki
 
 ## Plugins
 See [[Plugins]]
